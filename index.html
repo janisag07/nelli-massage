@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nelli – Bioenergetische Massage</title>
+    <meta name="description" content="Bioenergetische Massage – Termine nach Vereinbarung. Ganzheitliche Entspannung für Körper und Seele.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">Nelli</a>
+            <div class="nav-links">
+                <a href="#about">Über mich</a>
+                <a href="#services">Leistungen</a>
+                <a href="#booking">Termin buchen</a>
+                <a href="#contact">Kontakt</a>
+            </div>
+            <button class="nav-toggle" aria-label="Menü" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="nav-mobile" id="mobileMenu">
+            <a href="#about" onclick="closeMenu()">Über mich</a>
+            <a href="#services" onclick="closeMenu()">Leistungen</a>
+            <a href="#booking" onclick="closeMenu()">Termin buchen</a>
+            <a href="#contact" onclick="closeMenu()">Kontakt</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-tag">Bioenergetische Massage</p>
+            <h1>Heilung beginnt<br>mit Berührung</h1>
+            <p class="hero-sub">Ganzheitliche Entspannung für Körper und Seele.<br>Termine nach persönlicher Vereinbarung.</p>
+            <a href="#booking" class="btn btn-primary">Termin vereinbaren</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="about-image-placeholder">
+                        <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="60" cy="60" r="58" stroke="currentColor" stroke-width="0.5" opacity="0.3"/>
+                            <circle cx="60" cy="60" r="40" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+                            <circle cx="60" cy="60" r="20" stroke="currentColor" stroke-width="0.5" opacity="0.15"/>
+                            <circle cx="60" cy="60" r="4" fill="currentColor" opacity="0.3"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p class="section-tag">Über mich</p>
+                    <h2>Nelli</h2>
+                    <p>Seit vielen Jahren widme ich mich der bioenergetischen Massage – einer sanften, ganzheitlichen Methode, die darauf abzielt, die natürlichen Energieflüsse im Körper wieder in Einklang zu bringen.</p>
+                    <p>In meinem privaten Praxisraum schaffe ich einen Ort der Ruhe und des Vertrauens, an dem Sie sich vollkommen fallen lassen können. Jede Behandlung ist individuell auf Sie abgestimmt.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section-alt" id="services">
+        <div class="container">
+            <p class="section-tag center">Leistungen</p>
+            <h2 class="center">Was ich anbiete</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="24" cy="24" r="18"/><path d="M24 12v24M12 24h24"/></svg>
+                    </div>
+                    <h3>Bioenergetische Massage</h3>
+                    <p>Sanfte Behandlung zur Lösung energetischer Blockaden und Wiederherstellung des inneren Gleichgewichts.</p>
+                    <p class="service-detail">60 Minuten</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="24" cy="24" r="18"/><path d="M18 18c0-3.3 2.7-6 6-6s6 2.7 6 6c0 6-6 6-6 12M24 38v0"/></svg>
+                    </div>
+                    <h3>Erstberatung</h3>
+                    <p>Persönliches Kennenlernen und gemeinsame Besprechung Ihrer Anliegen und Ziele für die Behandlung.</p>
+                    <p class="service-detail">30 Minuten – kostenfrei</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="24" cy="24" r="18"/><path d="M16 24c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8"/></svg>
+                    </div>
+                    <h3>Intensivbehandlung</h3>
+                    <p>Vertiefte Sitzung für nachhaltige Entspannung und tiefgreifende energetische Arbeit.</p>
+                    <p class="service-detail">90 Minuten</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking -->
+    <section class="section" id="booking">
+        <div class="container">
+            <p class="section-tag center">Termin buchen</p>
+            <h2 class="center">Vereinbaren Sie Ihren Termin</h2>
+            <p class="center booking-intro">Wählen Sie Ihre gewünschte Behandlung, einen passenden Termin und bezahlen Sie bequem online. Sie erhalten anschließend eine Bestätigung per E-Mail.</p>
+
+            <div class="booking-widget" id="bookingWidget">
+                <!-- Step 1: Service Selection -->
+                <div class="booking-step active" id="step1">
+                    <h3 class="step-title">1. Behandlung wählen</h3>
+                    <div class="service-options">
+                        <label class="service-option">
+                            <input type="radio" name="service" value="erstberatung" data-price="0" data-duration="30">
+                            <div class="option-card">
+                                <div class="option-info">
+                                    <strong>Erstberatung</strong>
+                                    <span>30 Min. – Kennenlernen & Besprechung</span>
+                                </div>
+                                <span class="option-price">Kostenfrei</span>
+                            </div>
+                        </label>
+                        <label class="service-option">
+                            <input type="radio" name="service" value="massage60" data-price="65" data-duration="60">
+                            <div class="option-card">
+                                <div class="option-info">
+                                    <strong>Bioenergetische Massage</strong>
+                                    <span>60 Min. – Ganzheitliche Behandlung</span>
+                                </div>
+                                <span class="option-price">65 €</span>
+                            </div>
+                        </label>
+                        <label class="service-option">
+                            <input type="radio" name="service" value="massage90" data-price="90" data-duration="90">
+                            <div class="option-card">
+                                <div class="option-info">
+                                    <strong>Intensivbehandlung</strong>
+                                    <span>90 Min. – Vertiefte energetische Arbeit</span>
+                                </div>
+                                <span class="option-price">90 €</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Step 2: Date & Time -->
+                <div class="booking-step" id="step2">
+                    <h3 class="step-title">2. Datum & Uhrzeit</h3>
+                    <div class="datetime-grid">
+                        <div class="date-picker">
+                            <div class="calendar-header">
+                                <button class="cal-nav" onclick="changeMonth(-1)" aria-label="Vorheriger Monat">‹</button>
+                                <span id="calendarMonth"></span>
+                                <button class="cal-nav" onclick="changeMonth(1)" aria-label="Nächster Monat">›</button>
+                            </div>
+                            <div class="calendar-weekdays">
+                                <span>Mo</span><span>Di</span><span>Mi</span><span>Do</span><span>Fr</span><span>Sa</span><span>So</span>
+                            </div>
+                            <div class="calendar-days" id="calendarDays"></div>
+                        </div>
+                        <div class="time-picker" id="timePicker">
+                            <p class="time-label">Verfügbare Zeiten:</p>
+                            <div class="time-slots" id="timeSlots">
+                                <p class="time-hint">Bitte wählen Sie zuerst ein Datum.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3: Contact Details -->
+                <div class="booking-step" id="step3">
+                    <h3 class="step-title">3. Ihre Daten</h3>
+                    <form class="contact-form" id="bookingForm" onsubmit="return false;">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">Vorname *</label>
+                                <input type="text" id="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Nachname *</label>
+                                <input type="text" id="lastName" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-Mail *</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefon *</label>
+                            <input type="tel" id="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="notes">Anmerkungen (optional)</label>
+                            <textarea id="notes" rows="3" placeholder="Gibt es etwas, das ich vorab wissen sollte?"></textarea>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Step 4: Summary & Pay -->
+                <div class="booking-step" id="step4">
+                    <h3 class="step-title">4. Zusammenfassung & Bezahlung</h3>
+                    <div class="booking-summary" id="bookingSummary"></div>
+                </div>
+
+                <!-- Navigation -->
+                <div class="booking-nav">
+                    <button class="btn btn-ghost" id="prevBtn" onclick="prevStep()" style="display:none;">Zurück</button>
+                    <button class="btn btn-primary" id="nextBtn" onclick="nextStep()">Weiter</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+        <div class="container">
+            <p class="section-tag center">Kontakt</p>
+            <h2 class="center">So erreichen Sie mich</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4L12 13 2 4"/></svg>
+                    <h3>E-Mail</h3>
+                    <a href="mailto:heilung.nelli@gmail.com">heilung.nelli@gmail.com</a>
+                </div>
+                <div class="contact-card">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    <h3>Termine</h3>
+                    <p>Nach persönlicher Vereinbarung</p>
+                </div>
+                <div class="contact-card">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <h3>Behandlungsort</h3>
+                    <p>Private Praxis – Adresse erhalten Sie nach der Buchung</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© <span id="year"></span> Nelli – Bioenergetische Massage</p>
+            <div class="footer-links">
+                <a href="#" onclick="showLegal('impressum'); return false;">Impressum</a>
+                <a href="#" onclick="showLegal('datenschutz'); return false;">Datenschutz</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Legal Modal -->
+    <div class="modal-overlay" id="legalModal" onclick="closeLegal(event)">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeLegal()">&times;</button>
+            <div id="legalContent"></div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="successModal" onclick="closeSuccess(event)">
+        <div class="modal-content modal-success">
+            <svg viewBox="0 0 64 64" fill="none" stroke="var(--accent)" stroke-width="2"><circle cx="32" cy="32" r="30"/><path d="M20 32l8 8 16-16"/></svg>
+            <h2>Buchung bestätigt!</h2>
+            <p id="successMessage"></p>
+            <button class="btn btn-primary" onclick="closeSuccess()">Schließen</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
